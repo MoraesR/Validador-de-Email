@@ -17,4 +17,6 @@ if __name__ == "__main__":
         ]
         print(is_valid_email(test_emails[0]))
         print(is_valid_email(test_emails[1]))
+            if is_valid_email(test_emails[0]):
+                print(f"{test_emails[0]} is a valid email.")
     main()  
