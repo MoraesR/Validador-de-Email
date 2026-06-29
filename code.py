@@ -15,7 +15,7 @@ def is_valid_email(email: str) -> bool:
   
     return bool(EMAIL_REGEX.match(email))
 
-
+teste = "rodrigomoraes@outlook.com"
 def main():
     
     test_emails = [
